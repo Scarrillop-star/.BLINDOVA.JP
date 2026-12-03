@@ -1,0 +1,19 @@
+{
+  "name": "blindova-educativo",
+  "version": "2.0.1",
+  "description": "Plataforma educativa accesible BLINDOVA: asistencia, calendario y tareas",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0 <21.0.0"
+  },
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
+  }
+}
